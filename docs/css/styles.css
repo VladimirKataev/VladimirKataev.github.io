@@ -1,89 +1,50 @@
 /*  *Copied in large part from 
     * https://www.w3schools.com/css/tryit.asp?filename=trycss_template4 
     * https://www.w3schools.com/howto/tryit.asp?filename=tryhow_css_sidebar_responsive    
+    * https://www.w3schools.com/html/tryit.asp?filename=tryhtml_responsive_media_query3
 */
 
 * {
     box-sizing: border-box;
-
 }
 
 body {
-    margin: 0;
-    font-family: Arial, Helvetica, sans-serif;
+    font-family: sans-serif;
 }
 
 .sidebar {
-  margin: 0;
-  padding: 0;
-  width: 200px;
-  background-color: #ccc;
-  position: fixed;
-  height: 100%;
-  overflow: auto;
+  background-color: #aaa;
+  float: left;
+  width: 20%;
+  text-align: left;
 }
 
-.sidebar a {
+.sidebar a { /* sidebar links */
+  padding: 8px;
+  margin-top: 7px;
   display: block;
+  width: 100%;
   color: black;
-  padding: 16px;
-  text-decoration: none;
 }
  
-.sidebar a.active {
-  color: white;
-}
 
-.sidebar a:hover:not(.active) {
-  background-color: #555;
-  color: white;
-}
-
-
-div.content {
-  margin-left: 200px;
-  padding: 1px 16px;
-  height: 1000px;
-}
-
-#resumeButton {
-  display: inline-block;
-  padding: 15px 25px;
-  font-size: 24px;
-  cursor: pointer;
-  text-align: center;
-  text-decoration: none;
-  outline: none;
-  color: #fff;
-  background-color: #999;
-  border: none;
-  border-radius: 15px;
-  box-shadow: 0 9px #bbb;
-
-}
-
-#resumeButton:hover {background-color: #666}
-
-#resumeButton:active {
-  background-color: #666;
-  box-shadow: 0 5px #888;
-  transform: translateY(4px);
+.content {
+  float: left;
+  width: 80%;
+  padding: 0 20px;
 }
 
 
-@media screen and (max-width: 700px) {
-  .sidebar {
+
+@media only screen and (max-width: 400px) {
+  .content, .sidebar {
     width: 100%;
-    height: auto;
-    position: relative;
   }
-  .sidebar a {float: left;}
-  div.content {margin-left: 0;}
 }
 
-@media screen and (max-width: 400px) {
-  .sidebar a {
-    text-align: center;
-    float: none;
-  }
+.footer {
+  background-color:#e5e5e5;
+  text-align:center;
+  padding:10px;
+  margin-top:7px; 
 }
